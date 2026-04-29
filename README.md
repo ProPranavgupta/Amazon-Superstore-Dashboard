@@ -35,6 +35,8 @@ The objective is to analyze business performance, identify trends, and generate 
 
 # 📸 Dashboard Preview-
 
+* Screenshot of Amazaon Superstore Dashboard-
+* https://github.com/ProPranavgupta/Amazon-Superstore-Dashboard/blob/main/Screenshot%202026-04-29%20180927.png
 
 # 📈 Learning Outcomes
 
